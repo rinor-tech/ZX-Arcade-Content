@@ -1,0 +1,19 @@
+---
+description: "Local project overrides — ZXC"
+alwaysApply: true
+---
+
+# Local Project Overrides — ZX-Arcade Content
+
+- **Project ID / slug:** ZXC / `ZX-Arcade-Content`
+- **Repository:** https://github.com/rinor-tech/ZX-Arcade-Content
+- **Gold source:** https://github.com/rinor-tech/engineering_playbook_gold
+- **Gold version / pin:** `v0.3.0` / `273d80fddc7e242fb5b2603c29ac26d0986771b9` (see [docs/playbook-sync.md](../../docs/playbook-sync.md))
+- **Bootstrap profile:** minimal / adopt-existing (CUR-GOLD-037 preparatory PR; merge requires separate owner GO)
+
+- **Content catalog repo:** manifests/objects/releases only; do not invent legal licenses from owner publication grants
+- **Do not** add empty ceremonial directories beyond Lite minimal files
+- **Large binaries / releases:** prefer existing Release objects; avoid duplicating bulk media into process PRs
+- **legal_status=unknown** historical markers remain meaningful; owner-authorized ≠ rightsholder license
+
+Локальное правило уточняет Gold Lite, но не отменяет согласование PROD, защиту секретов/корпоративных данных и честность проверок. Конфликт документировать и отправить на review.
