@@ -19,4 +19,4 @@
 Tip commit SHA intentionally omitted from this report body.
 
 ## PR
-(pending) (REVIEW; no self-merge)
+https://github.com/rinor-tech/ZX-Arcade-Content/pull/2 (REVIEW; no self-merge)
